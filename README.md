@@ -3,10 +3,10 @@
 <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=Alexis-Dim.Alexis-Dim" />
 
 <p align="center">
-  <a href="https://github.com/Alexis-Dim/Alexis-Dim/raw/main/Animation-dark.svg">
+  <a href="https://github.com/Alexis-Dim/Alexis-Dim/raw/main/Animation-dark.svg#gh-dark-mode-only">
     <img src="https://github.com/Alexis-Dim/Alexis-Dim/raw/main/Animation-dark.svg#gh-dark-mode-only" alt="Spaceship Animation" />
   </a>
-  <a href="https://github.com/Alexis-Dim/Alexis-Dim/raw/main/Animation-light.svg">
+  <a href="https://github.com/Alexis-Dim/Alexis-Dim/raw/main/Animation-light.svg#gh-light-mode-only">
     <img src="https://github.com/Alexis-Dim/Alexis-Dim/raw/main/Animation-light.svg#gh-light-mode-only" alt="Spaceship Animation" />
   </a>
 </p>
