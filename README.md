@@ -4,9 +4,7 @@
 
 <h3 align="center">A Software Developer and Tech Enthusiast in Greece 🇬🇷</h3>
 
-<div align="center" style="margin: 0; padding: 0;">
-
-  <p align="center">
+<p align="center">
   <a href="https://github.com/Alexis-Dim/Alexis-Dim/raw/main/Animation-dark.svg#gh-dark-mode-only">
     <img src="https://github.com/Alexis-Dim/Alexis-Dim/raw/main/Animation-dark.svg#gh-dark-mode-only" alt="Spaceship Animation" />
   </a>
@@ -14,7 +12,7 @@
     <img src="https://github.com/Alexis-Dim/Alexis-Dim/raw/main/Animation-light.svg#gh-light-mode-only" alt="Spaceship Animation" />
   </a>
 </p>
-  
+
 <!---
 Alexis-Dim/Alexis-Dim is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
